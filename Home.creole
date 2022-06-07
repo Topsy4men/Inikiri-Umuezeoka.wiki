@@ -1,0 +1,71 @@
+Welcome to the Inikiri-Umuezeoka wiki!
+{{Infobox settlement
+| official_name            = Inikiri Umuezeoka
+| other_name               = Inikiri Bernard
+| settlement_type          = Town
+| image_skyline            = Bernard_ukwa.jpg
+| imagesize              = 250px
+| image_caption            = The founding father of Inikiri Umuezeoka (Inikiri Bernard)
+| pushpin_map              = Nigeria
+| pushpin_mapsize          = 250
+| pushpin_map_caption      = Location in Nigeria
+| subdivision_type         = Country
+| subdivision_name         = {{flag|Nigeria}}
+| subdivision_type1        = [[States of Nigeria|State]]
+| subdivision_name1        = [[Ebonyi State]]
+| subdivision_type2        = [[City in Nigeria|City]]
+| subdivision_name2        =  [[Inikiri Umuezeoka]]
+| subdivision_type3        = 
+| subdivision_name3        = [[Benue State]]
+| established_date         = <!-- Area    --------------------->
+| unit_pref                = Metric
+| area_land_km2            = <!--See table @ Template:Infobox Settlement for details on automatic unit conversion-->
+<!-- Population   ----------------------->| population_as_of         = 
+| population_blank1_title  = Ethnicity
+| population_blank2_title  = Religions
+| population_density_blank1_sq_mi = <!-- General information  --------------->|
+| timezone                 = [[West Africa Time|WAT]]
+| utc_offset               = +1
+| coordinates              = {{coord|6|40|30|N|8|00|05|E|type:city_region:NG|display=inline,title}}
+| elevation_footnotes      = 
+| elevation_m              = 
+| elevation_ft             = <!-- Area/postal codes & others -------->
+| postal_code_type         = 
+| postal_code              = 
+| area_code                = 
+| iso_code                 = 
+| website                  = 
+| footnotes                = 
+}}
+ 
+'''Inikiri Umuezeoka''' is a community in [[Ebonyi State]], Southeast [[Nigeria]]. Inikiri Umuezeoka is located in the [[Ohaukwu]] local government area of Ebonyi State<ref>{{Cite web |title=Search Result - inikiri Ebonyi - Nigeria Postcode 
+
+The inhabitants of the community is the indigenous people of [[Ezza people|Ezza]] Effium of Umuezeoka clan. The most spoken indigenous language in the community is [[Ezza language]].<ref>{{Citation |title=Onueke |date=2022-04-20 |url=https://en.wikipedia.org/w/index.php?title=Onueke&oldid=1083713495 |work=Wikipedia |language=en |access-date=2022-04-20}}</ref>
+
+== Economy ==
+The major occupation in Inikiri Umuezeoka is agriculture. The major agricultural produce include: yam, cassava, rice, groundnut, palm oil, vegetables, etc.<ref>{{Citation |title=Effium |date=2022-03-16 |url=https://en.wikipedia.org/w/index.php?title=Effium&oldid=1077520923 |work=Wikipedia |language=en |access-date=2022-04-20}}</ref>
+
+== Demographics ==
+Inikiri Umuezeoka community is made up of three clans: Umu Ugo, Umu Enyi and Umu Igboke; from the Umuezeoka clan of [[Ezza Ezekunna]].
+
+== History ==
+The history of the people of Inikiri Umuezeoka community in Ebonyi State can be traced to their ancestral home at [[Onueke]]. The establishment of the popular [[Inikiri Bernard market]] named after an illustrious son of the community, late Mr. [[Bernard Ukwa]] enhanced the growth and development of the community. He created the first accessible road ( Inikiri Bernard road) which is the community's major road <ref>{{Cite web |title=Ebonyi Community Wants Govt To Fix Inikiri Road {{!}} Ebonyi Online |url=http://www.ebonyionline.com/ebonyi-community-wants-govt-to-fix-inikiri-road/ |access-date=2022-04-20 |website=www.ebonyionline.com}}</ref>
+
+== Culture ==
+There are numerous cultural practices in the community as it can be traced to their ancestral home at Onueke, Ezza North/South local government areas, Ebonyi State. The people of the community visits their ancestral home for their major cultural activities as the entire Ezza nation always gather at Onueke for their annual cultural festivals. <ref>{{Citation |title=Onueke |date=2022-04-20 |url=https://en.wikipedia.org/w/index.php?title=Onueke&oldid=1083713495 |work=Wikipedia |language=en |access-date=2022-04-20}}</ref>
+
+Inikiri Umuezeoka shares common boundaries with [[Benue State (Ado local government area)|Ulayi]], [[Agila]], [[ohaukwu local government area|Umuezeokaoha]] and [[Effium Urban]].{{cn}}
+
+Inikiri Umuezeoka has a very large market popularly known as Inikiri Bernard market among many others where agricultural commodities are traded in large quantities and transported to other parts of the country <ref>{{Cite web |title=Google Earth |url=https://earth.google.com/web/@6.6736189,8.00225903,119.13270124a,2473.15127686d,35y,0h,0t,0r/data=CkcaRRI_CiUweDEwNWI0N2UzMjAwOTBlMjM6MHhjMzAwMzYxOWIxYjQ1NDE1KhZJbmlraXJpIEJlcm5hcmQgTWFya2V0GAEgAQ |access-date=2022-04-20 |website=earth.google.com}}</ref>.
+
+== References ==
+{{Reflist}}
+
+{{Ebonyi State}}
+
+[[Category:Populated places in Ebonyi State]]
+
+
+{{Ebonyi-geo-stub}}
+
+{{Drafts moved from mainspace|date=April 2022}}
