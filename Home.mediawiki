@@ -1,0 +1,53 @@
+Welcome to the Inikiri-Umuezeoka wiki!
+{{Infobox settlement
+| official_name            = Inikiri Umuezeoka
+| other_name               = Inikiri Bernard
+| settlement_type          = Town
+| image_skyline            = Bernard_ukwa.jpg
+| imagesize              = 250px
+| image_caption            = The founding father of Inikiri Umuezeoka (Inikiri Bernard)
+| pushpin_map              = Nigeria
+| pushpin_mapsize          = 250
+| pushpin_map_caption      = Location in Nigeria
+| subdivision_type         = Country
+| subdivision_name         = {{flag|Nigeria}}
+| subdivision_type1        = [[States of Nigeria|State]]
+| subdivision_name1        = [[Ebonyi State]]
+| subdivision_type2        = [[City in Nigeria|City]]
+| subdivision_name2        =  [[Inikiri Umuezeoka]]
+| subdivision_type3        = 
+| subdivision_name3        = [[Benue State]]
+| established_date         = <!-- Area    --------------------->
+| unit_pref                = Metric
+| area_land_km2            = <!--See table @ Template:Infobox Settlement for details on automatic unit conversion-->
+<!-- Population   ----------------------->| population_as_of         = 
+| population_blank1_title  = Ethnicity
+| population_blank2_title  = Religions
+| population_density_blank1_sq_mi = <!-- General information  --------------->|
+| timezone                 = [[West Africa Time|WAT]]
+| utc_offset               = +1
+| coordinates              = {{coord|6|40|30|N|8|00|05|E|type:city_region:NG|display=inline,title}}
+| elevation_footnotes      = 
+| elevation_m              = 
+| elevation_ft             = <!-- Area/postal codes & others -------->
+| postal_code_type         = 
+| postal_code              = 
+| area_code                = 
+| iso_code                 = 
+| website                  = 
+| footnotes                = 
+}}
+ 
+'''Inikiri Umuezeoka''' is a community in [[Ebonyi State]], Southeast [[Nigeria]]. Inikiri Umuezeoka is located in the [[Ohaukwu]] local government area of Ebonyi State<ref>{{Cite web |title=Search Result - inikiri Ebonyi - Nigeria Postcode 
+
+The inhabitants of the community is the indigenous people of [[Ezza people|Ezza]] Effium of Umuezeoka clan.
+
+== References ==
+{{Reflist}}
+
+{{Ebonyi State}}
+
+[[Category:Populated places in Ebonyi State]]
+
+
+{{Ebonyi-geo-stub}}
